@@ -110,7 +110,7 @@
     </section>
 
 
-<Testimonials />
+
 
 <!-- Feedback & Complaints CTA -->
 <section class="feedback-section py-6">
@@ -396,7 +396,7 @@ import WeatherCheckTwo from '~/components/Frontend/WeatherCheckTwo.vue'
     border-radius:50%;
     background:#dc3545;
     color:#fff;
-    display:flex;
+    display:none;
     align-items:center;
     justify-content:center;
     font-size:2rem;
@@ -451,7 +451,7 @@ import WeatherCheckTwo from '~/components/Frontend/WeatherCheckTwo.vue'
     border-radius:50%;
     background:linear-gradient(135deg,#198754,#82bba0);
     color:#fff;
-    display:flex;
+    display:none;
     align-items:center;
     justify-content:center;
     font-size:2rem;

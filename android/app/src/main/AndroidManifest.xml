@@ -29,8 +29,6 @@
    <meta-data
             android:name="com.transistorsoft.locationmanager.license"
             android:value="eyJhbGciOiJFZERTQSIsImtpZCI6ImVkMjU1MTktbWFpbi12MSJ9.eyJvcyI6ImFuZHJvaWQiLCJhcHBfaWQiOiJpbmZvLmxhc2YuYXBwIiwib3JkZXJfbnVtYmVyIjoxNzgxNiwicmVuZXdhbF91cmwiOiJodHRwczovL3Nob3AudHJhbnNpc3RvcnNvZnQuY29tL2NhcnQvMzkzNjcwNzEyMzYxOTk6MT9ub3RlPTExODA1IiwiY3VzdG9tZXJfaWQiOjEwNzQyLCJwcm9kdWN0IjoiY2FwYWNpdG9yLWJhY2tncm91bmQtZ2VvbG9jYXRpb24iLCJrZXlfdmVyc2lvbiI6MSwiYWxsb3dlZF9zdWZmaXhlcyI6WyIuZGV2IiwiLmRldmVsb3BtZW50IiwiLnN0YWdpbmciLCIuc3RhZ2UiLCIucWEiLCIudWF0IiwiLnRlc3QiLCIuZGVidWciXSwibWF4X2J1aWxkX3N0YW1wIjoyMDI3MTIxMCwiZ3JhY2VfYnVpbGRzIjowLCJlbnRpdGxlbWVudHMiOlsiY29yZSJdLCJpYXQiOjE3OTQzMTU4Mzh9.2lb1FgMgxBMoSB65GBrV8-ti88GOdJy4K0n-SSflwiYTVBssYkzdXfjKzG6fClKvFLrgUDdMTHvrDsjBMAuVAw" />
-
-
         <meta-data
             android:name="com.google.mlkit.vision.DEPENDENCIES"
             android:value="barcode_ui" />
