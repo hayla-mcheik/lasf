@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-
+import { useBackgroundGps } from '~/composables/useBackgroundGps'
 export const useAuthStore = defineStore('auth', {
 
   state: () => ({
@@ -15,20 +15,10 @@ export const useAuthStore = defineStore('auth', {
   }),
 
 
-  persist: {
-
+   persist: {
     key: 'auth',
-
-    storage: piniaPluginPersistedstate.cookies({
-
-      sameSite: 'lax',
-
-      path: '/',
-
-      maxAge: 604800
-
-    }),
-
+    pick: ['user', 'token'],
+    storage: piniaPluginPersistedstate.localStorage()
   },
 
 getters: {
@@ -571,6 +561,19 @@ async deleteAccount() {
             }
         })
 
+              /*
+      |--------------------------------------------------------------------------
+      | STOP NATIVE GPS (otherwise it keeps uploading with a dead token)
+      |--------------------------------------------------------------------------
+      */
+
+      if (import.meta.client) {
+        try {
+          await useBackgroundGps().stopBackgroundGps()
+        } catch (error) {
+          console.error('Stop GPS on logout failed:', error)
+        }
+      }
         // Clear authentication after successful deletion.
         this.user = null
         this.token = null
@@ -644,6 +647,21 @@ async deleteAccount() {
 
         }
 
+      }
+
+
+      /*
+      |--------------------------------------------------------------------------
+      | STOP NATIVE GPS (otherwise it keeps uploading with a dead token)
+      |--------------------------------------------------------------------------
+      */
+
+      if (import.meta.client) {
+        try {
+          await useBackgroundGps().stopBackgroundGps()
+        } catch (error) {
+          console.error('Stop GPS on logout failed:', error)
+        }
       }
 
 
